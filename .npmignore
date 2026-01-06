@@ -1,0 +1,28 @@
+# Source files (we want to include src/)
+# Only ignore development files
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Development
+*.log
+coverage/
+.env*
+
+# Git
+.git/
+.gitignore
+
+# Docs (keep README)
+docs/
+
+# Config files not needed for package
+tsconfig.json
+.npmignore

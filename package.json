@@ -1,0 +1,43 @@
+{
+  "name": "react-native-game-framework",
+  "version": "1.0.0",
+  "description": "Universal framework for building grid-based mobile games with React Native",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "author": "Bartlomiej Zimny",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bartlomiejzimny/react-native-game-framework.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bartlomiejzimny/react-native-game-framework/issues"
+  },
+  "homepage": "https://github.com/bartlomiejzimny/react-native-game-framework#readme",
+  "keywords": [
+    "react-native",
+    "game",
+    "framework",
+    "grid",
+    "mobile",
+    "zustand",
+    "reanimated",
+    "match-3",
+    "puzzle",
+    "word-game"
+  ],
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0",
+    "react-native": ">=0.71.0",
+    "zustand": "^4.0.0 || ^5.0.0",
+    "react-native-reanimated": "^2.10.0 || ^3.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-native": "^0.72.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "src/**/*"
+  ]
+}
