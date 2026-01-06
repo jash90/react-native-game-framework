@@ -32,3 +32,19 @@ export {
   isInSelectionSet,
   DEFAULT_SELECTION_CONFIG,
 } from './useSelection';
+
+// Sound hooks
+export type { UseSoundOptions, UseSoundReturn } from './useSound';
+export { useSound } from './useSound';
+
+// Haptics hooks
+export type { UseHapticsReturn } from './useHaptics';
+export { useHaptics } from './useHaptics';
+
+// Settings hooks
+export type { UseSettingsReturn } from './useSettings';
+export { useSettings } from './useSettings';
+
+// Modal hooks
+export type { UseModalReturn } from './useModal';
+export { useModal, useModals } from './useModal';

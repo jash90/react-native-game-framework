@@ -1,20 +1,28 @@
 /**
- * Framework Services - Public API
+ * Services
+ *
+ * Framework services for sound, haptics, and storage.
  */
 
-export type {
-  BaseAnimationConfig,
-  ValidationResult,
-  ProcessingResult,
-  PhaseCallbacks,
-  BaseStateSnapshot,
-  OrchestratorConfig,
-  OrchestratorFactory,
-} from './BaseOrchestrator';
+export {
+  SoundService,
+  soundService,
+  type SoundConfig,
+  type PlayOptions,
+} from './SoundService';
 
 export {
-  BaseOrchestrator,
-  DEFAULT_ANIMATION_CONFIG,
-  DEFAULT_ORCHESTRATOR_CONFIG,
-  createOrchestratorSingleton,
-} from './BaseOrchestrator';
+  HapticsService,
+  hapticsService,
+  type HapticsConfig,
+  type HapticStyle,
+} from './HapticsService';
+
+export {
+  StorageService,
+  storageService,
+  type StorageConfig,
+  type GameSettings,
+  type HighScoreEntry,
+  type GameStats,
+} from './StorageService';
